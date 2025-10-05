@@ -1,0 +1,61 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36301.6
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "src", "src", "{02EA681E-C7D8-13C7-8484-4AC65E1B71E8}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "presentation", "presentation", "{B2845660-6FDB-4A49-AC6E-07EE06FD25A6}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Test", "Test", "{259177D1-53BE-4481-9134-763F06307EA0}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Core", "Core", "{4A4D1EA8-4584-412C-BA31-F5F007384905}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "infrastructure", "infrastructure", "{C0B2F96F-5D79-445A-A8D4-8881EB1EA440}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "LibraryManager.Domain", "src\core\LibraryManager.domain\LibraryManager.Domain\LibraryManager.Domain.csproj", "{916A117E-F58F-4ED4-A616-20560ABAE644}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "LibraryManager.Application", "src\core\LibraryManager.Application\LibraryManager.Application.csproj", "{35D073CA-1AD0-4FE7-9026-1C6B0E241AE7}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "LibraryManager.Persistance", "src\infrastructure\LibraryManager.Persistance\LibraryManager.Persistance.csproj", "{F491153F-5523-4D7C-A86D-E9A9A89236B8}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "LibraryManager.ConsoleApp", "presentation\LibraryManager.ConsoleApp\LibraryManager.ConsoleApp.csproj", "{BCAD38EC-A833-4AC4-B7DF-360F85F1C49B}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{916A117E-F58F-4ED4-A616-20560ABAE644}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{916A117E-F58F-4ED4-A616-20560ABAE644}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{916A117E-F58F-4ED4-A616-20560ABAE644}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{916A117E-F58F-4ED4-A616-20560ABAE644}.Release|Any CPU.Build.0 = Release|Any CPU
+		{35D073CA-1AD0-4FE7-9026-1C6B0E241AE7}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{35D073CA-1AD0-4FE7-9026-1C6B0E241AE7}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{35D073CA-1AD0-4FE7-9026-1C6B0E241AE7}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{35D073CA-1AD0-4FE7-9026-1C6B0E241AE7}.Release|Any CPU.Build.0 = Release|Any CPU
+		{F491153F-5523-4D7C-A86D-E9A9A89236B8}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{F491153F-5523-4D7C-A86D-E9A9A89236B8}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{F491153F-5523-4D7C-A86D-E9A9A89236B8}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{F491153F-5523-4D7C-A86D-E9A9A89236B8}.Release|Any CPU.Build.0 = Release|Any CPU
+		{BCAD38EC-A833-4AC4-B7DF-360F85F1C49B}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{BCAD38EC-A833-4AC4-B7DF-360F85F1C49B}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{BCAD38EC-A833-4AC4-B7DF-360F85F1C49B}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{BCAD38EC-A833-4AC4-B7DF-360F85F1C49B}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+		{4A4D1EA8-4584-412C-BA31-F5F007384905} = {02EA681E-C7D8-13C7-8484-4AC65E1B71E8}
+		{C0B2F96F-5D79-445A-A8D4-8881EB1EA440} = {02EA681E-C7D8-13C7-8484-4AC65E1B71E8}
+		{916A117E-F58F-4ED4-A616-20560ABAE644} = {4A4D1EA8-4584-412C-BA31-F5F007384905}
+		{35D073CA-1AD0-4FE7-9026-1C6B0E241AE7} = {4A4D1EA8-4584-412C-BA31-F5F007384905}
+		{F491153F-5523-4D7C-A86D-E9A9A89236B8} = {C0B2F96F-5D79-445A-A8D4-8881EB1EA440}
+		{BCAD38EC-A833-4AC4-B7DF-360F85F1C49B} = {B2845660-6FDB-4A49-AC6E-07EE06FD25A6}
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {59F85090-600E-43CB-B280-CB30CC0F902F}
+	EndGlobalSection
+EndGlobal

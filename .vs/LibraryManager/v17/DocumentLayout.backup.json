@@ -1,0 +1,408 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\zulfu\\OneDrive\\Desktop\\Z\u0027s\\Code\\Tasks\\MiniProject(Entity-Framework)\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{916A117E-F58F-4ED4-A616-20560ABAE644}|src\\core\\LibraryManager.domain\\LibraryManager.Domain\\LibraryManager.Domain.csproj|c:\\users\\zulfu\\onedrive\\desktop\\z\u0027s\\code\\tasks\\miniproject(entity-framework)\\src\\core\\librarymanager.domain\\librarymanager.domain\\entities\\reserveditem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{916A117E-F58F-4ED4-A616-20560ABAE644}|src\\core\\LibraryManager.domain\\LibraryManager.Domain\\LibraryManager.Domain.csproj|solutionrelative:src\\core\\librarymanager.domain\\librarymanager.domain\\entities\\reserveditem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F491153F-5523-4D7C-A86D-E9A9A89236B8}|src\\infrastructure\\LibraryManager.Persistance\\LibraryManager.Persistance.csproj|c:\\users\\zulfu\\onedrive\\desktop\\z\u0027s\\code\\tasks\\miniproject(entity-framework)\\src\\infrastructure\\librarymanager.persistance\\implementations\\repositories\\authorrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F491153F-5523-4D7C-A86D-E9A9A89236B8}|src\\infrastructure\\LibraryManager.Persistance\\LibraryManager.Persistance.csproj|solutionrelative:src\\infrastructure\\librarymanager.persistance\\implementations\\repositories\\authorrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{35D073CA-1AD0-4FE7-9026-1C6B0E241AE7}|src\\core\\LibraryManager.Application\\LibraryManager.Application.csproj|c:\\users\\zulfu\\onedrive\\desktop\\z\u0027s\\code\\tasks\\miniproject(entity-framework)\\src\\core\\librarymanager.application\\interfaces\\repositories\\ireservationrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{35D073CA-1AD0-4FE7-9026-1C6B0E241AE7}|src\\core\\LibraryManager.Application\\LibraryManager.Application.csproj|solutionrelative:src\\core\\librarymanager.application\\interfaces\\repositories\\ireservationrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BCAD38EC-A833-4AC4-B7DF-360F85F1C49B}|presentation\\LibraryManager.ConsoleApp\\LibraryManager.ConsoleApp.csproj|c:\\users\\zulfu\\onedrive\\desktop\\z\u0027s\\code\\tasks\\miniproject(entity-framework)\\presentation\\librarymanager.consoleapp\\managmentapplication.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BCAD38EC-A833-4AC4-B7DF-360F85F1C49B}|presentation\\LibraryManager.ConsoleApp\\LibraryManager.ConsoleApp.csproj|solutionrelative:presentation\\librarymanager.consoleapp\\managmentapplication.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{35D073CA-1AD0-4FE7-9026-1C6B0E241AE7}|src\\core\\LibraryManager.Application\\LibraryManager.Application.csproj|c:\\users\\zulfu\\onedrive\\desktop\\z\u0027s\\code\\tasks\\miniproject(entity-framework)\\src\\core\\librarymanager.application\\interfaces\\repositories\\ibookrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{35D073CA-1AD0-4FE7-9026-1C6B0E241AE7}|src\\core\\LibraryManager.Application\\LibraryManager.Application.csproj|solutionrelative:src\\core\\librarymanager.application\\interfaces\\repositories\\ibookrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F491153F-5523-4D7C-A86D-E9A9A89236B8}|src\\infrastructure\\LibraryManager.Persistance\\LibraryManager.Persistance.csproj|c:\\users\\zulfu\\onedrive\\desktop\\z\u0027s\\code\\tasks\\miniproject(entity-framework)\\src\\infrastructure\\librarymanager.persistance\\implementations\\services\\reservationitemservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F491153F-5523-4D7C-A86D-E9A9A89236B8}|src\\infrastructure\\LibraryManager.Persistance\\LibraryManager.Persistance.csproj|solutionrelative:src\\infrastructure\\librarymanager.persistance\\implementations\\services\\reservationitemservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{35D073CA-1AD0-4FE7-9026-1C6B0E241AE7}|src\\core\\LibraryManager.Application\\LibraryManager.Application.csproj|c:\\users\\zulfu\\onedrive\\desktop\\z\u0027s\\code\\tasks\\miniproject(entity-framework)\\src\\core\\librarymanager.application\\interfaces\\services\\ireservationitemservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{35D073CA-1AD0-4FE7-9026-1C6B0E241AE7}|src\\core\\LibraryManager.Application\\LibraryManager.Application.csproj|solutionrelative:src\\core\\librarymanager.application\\interfaces\\services\\ireservationitemservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{35D073CA-1AD0-4FE7-9026-1C6B0E241AE7}|src\\core\\LibraryManager.Application\\LibraryManager.Application.csproj|c:\\users\\zulfu\\onedrive\\desktop\\z\u0027s\\code\\tasks\\miniproject(entity-framework)\\src\\core\\librarymanager.application\\interfaces\\repositories\\iauthorrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{35D073CA-1AD0-4FE7-9026-1C6B0E241AE7}|src\\core\\LibraryManager.Application\\LibraryManager.Application.csproj|solutionrelative:src\\core\\librarymanager.application\\interfaces\\repositories\\iauthorrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F491153F-5523-4D7C-A86D-E9A9A89236B8}|src\\infrastructure\\LibraryManager.Persistance\\LibraryManager.Persistance.csproj|c:\\users\\zulfu\\onedrive\\desktop\\z\u0027s\\code\\tasks\\miniproject(entity-framework)\\src\\infrastructure\\librarymanager.persistance\\implementations\\repositories\\reserveditemrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F491153F-5523-4D7C-A86D-E9A9A89236B8}|src\\infrastructure\\LibraryManager.Persistance\\LibraryManager.Persistance.csproj|solutionrelative:src\\infrastructure\\librarymanager.persistance\\implementations\\repositories\\reserveditemrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BCAD38EC-A833-4AC4-B7DF-360F85F1C49B}|presentation\\LibraryManager.ConsoleApp\\LibraryManager.ConsoleApp.csproj|c:\\users\\zulfu\\onedrive\\desktop\\z\u0027s\\code\\tasks\\miniproject(entity-framework)\\presentation\\librarymanager.consoleapp\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BCAD38EC-A833-4AC4-B7DF-360F85F1C49B}|presentation\\LibraryManager.ConsoleApp\\LibraryManager.ConsoleApp.csproj|solutionrelative:presentation\\librarymanager.consoleapp\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F491153F-5523-4D7C-A86D-E9A9A89236B8}|src\\infrastructure\\LibraryManager.Persistance\\LibraryManager.Persistance.csproj|c:\\users\\zulfu\\onedrive\\desktop\\z\u0027s\\code\\tasks\\miniproject(entity-framework)\\src\\infrastructure\\librarymanager.persistance\\implementations\\repositories\\bookrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F491153F-5523-4D7C-A86D-E9A9A89236B8}|src\\infrastructure\\LibraryManager.Persistance\\LibraryManager.Persistance.csproj|solutionrelative:src\\infrastructure\\librarymanager.persistance\\implementations\\repositories\\bookrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{35D073CA-1AD0-4FE7-9026-1C6B0E241AE7}|src\\core\\LibraryManager.Application\\LibraryManager.Application.csproj|c:\\users\\zulfu\\onedrive\\desktop\\z\u0027s\\code\\tasks\\miniproject(entity-framework)\\src\\core\\librarymanager.application\\interfaces\\services\\ibookservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{35D073CA-1AD0-4FE7-9026-1C6B0E241AE7}|src\\core\\LibraryManager.Application\\LibraryManager.Application.csproj|solutionrelative:src\\core\\librarymanager.application\\interfaces\\services\\ibookservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{35D073CA-1AD0-4FE7-9026-1C6B0E241AE7}|src\\core\\LibraryManager.Application\\LibraryManager.Application.csproj|c:\\users\\zulfu\\onedrive\\desktop\\z\u0027s\\code\\tasks\\miniproject(entity-framework)\\src\\core\\librarymanager.application\\interfaces\\services\\iauthorservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{35D073CA-1AD0-4FE7-9026-1C6B0E241AE7}|src\\core\\LibraryManager.Application\\LibraryManager.Application.csproj|solutionrelative:src\\core\\librarymanager.application\\interfaces\\services\\iauthorservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{916A117E-F58F-4ED4-A616-20560ABAE644}|src\\core\\LibraryManager.domain\\LibraryManager.Domain\\LibraryManager.Domain.csproj|c:\\users\\zulfu\\onedrive\\desktop\\z\u0027s\\code\\tasks\\miniproject(entity-framework)\\src\\core\\librarymanager.domain\\librarymanager.domain\\entities\\book.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{916A117E-F58F-4ED4-A616-20560ABAE644}|src\\core\\LibraryManager.domain\\LibraryManager.Domain\\LibraryManager.Domain.csproj|solutionrelative:src\\core\\librarymanager.domain\\librarymanager.domain\\entities\\book.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F491153F-5523-4D7C-A86D-E9A9A89236B8}|src\\infrastructure\\LibraryManager.Persistance\\LibraryManager.Persistance.csproj|c:\\users\\zulfu\\onedrive\\desktop\\z\u0027s\\code\\tasks\\miniproject(entity-framework)\\src\\infrastructure\\librarymanager.persistance\\implementations\\services\\bookservices.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F491153F-5523-4D7C-A86D-E9A9A89236B8}|src\\infrastructure\\LibraryManager.Persistance\\LibraryManager.Persistance.csproj|solutionrelative:src\\infrastructure\\librarymanager.persistance\\implementations\\services\\bookservices.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F491153F-5523-4D7C-A86D-E9A9A89236B8}|src\\infrastructure\\LibraryManager.Persistance\\LibraryManager.Persistance.csproj|c:\\users\\zulfu\\onedrive\\desktop\\z\u0027s\\code\\tasks\\miniproject(entity-framework)\\src\\infrastructure\\librarymanager.persistance\\implementations\\services\\authorservices.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F491153F-5523-4D7C-A86D-E9A9A89236B8}|src\\infrastructure\\LibraryManager.Persistance\\LibraryManager.Persistance.csproj|solutionrelative:src\\infrastructure\\librarymanager.persistance\\implementations\\services\\authorservices.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{916A117E-F58F-4ED4-A616-20560ABAE644}|src\\core\\LibraryManager.domain\\LibraryManager.Domain\\LibraryManager.Domain.csproj|c:\\users\\zulfu\\onedrive\\desktop\\z\u0027s\\code\\tasks\\miniproject(entity-framework)\\src\\core\\librarymanager.domain\\librarymanager.domain\\entities\\author.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{916A117E-F58F-4ED4-A616-20560ABAE644}|src\\core\\LibraryManager.domain\\LibraryManager.Domain\\LibraryManager.Domain.csproj|solutionrelative:src\\core\\librarymanager.domain\\librarymanager.domain\\entities\\author.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F491153F-5523-4D7C-A86D-E9A9A89236B8}|src\\infrastructure\\LibraryManager.Persistance\\LibraryManager.Persistance.csproj|c:\\users\\zulfu\\onedrive\\desktop\\z\u0027s\\code\\tasks\\miniproject(entity-framework)\\src\\infrastructure\\librarymanager.persistance\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F491153F-5523-4D7C-A86D-E9A9A89236B8}|src\\infrastructure\\LibraryManager.Persistance\\LibraryManager.Persistance.csproj|solutionrelative:src\\infrastructure\\librarymanager.persistance\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{35D073CA-1AD0-4FE7-9026-1C6B0E241AE7}|src\\core\\LibraryManager.Application\\LibraryManager.Application.csproj|c:\\users\\zulfu\\onedrive\\desktop\\z\u0027s\\code\\tasks\\miniproject(entity-framework)\\src\\core\\librarymanager.application\\utilities\\helper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{35D073CA-1AD0-4FE7-9026-1C6B0E241AE7}|src\\core\\LibraryManager.Application\\LibraryManager.Application.csproj|solutionrelative:src\\core\\librarymanager.application\\utilities\\helper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F491153F-5523-4D7C-A86D-E9A9A89236B8}|src\\infrastructure\\LibraryManager.Persistance\\LibraryManager.Persistance.csproj|c:\\users\\zulfu\\onedrive\\desktop\\z\u0027s\\code\\tasks\\miniproject(entity-framework)\\src\\infrastructure\\librarymanager.persistance\\migrations\\20251003104623_initialmigration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F491153F-5523-4D7C-A86D-E9A9A89236B8}|src\\infrastructure\\LibraryManager.Persistance\\LibraryManager.Persistance.csproj|solutionrelative:src\\infrastructure\\librarymanager.persistance\\migrations\\20251003104623_initialmigration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{916A117E-F58F-4ED4-A616-20560ABAE644}|src\\core\\LibraryManager.domain\\LibraryManager.Domain\\LibraryManager.Domain.csproj|c:\\users\\zulfu\\onedrive\\desktop\\z\u0027s\\code\\tasks\\miniproject(entity-framework)\\src\\core\\librarymanager.domain\\librarymanager.domain\\librarymanager.domain.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{916A117E-F58F-4ED4-A616-20560ABAE644}|src\\core\\LibraryManager.domain\\LibraryManager.Domain\\LibraryManager.Domain.csproj|solutionrelative:src\\core\\librarymanager.domain\\librarymanager.domain\\librarymanager.domain.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{916A117E-F58F-4ED4-A616-20560ABAE644}|src\\core\\LibraryManager.domain\\LibraryManager.Domain\\LibraryManager.Domain.csproj|c:\\users\\zulfu\\onedrive\\desktop\\z\u0027s\\code\\tasks\\miniproject(entity-framework)\\src\\core\\librarymanager.domain\\librarymanager.domain\\entities\\base\\baseentity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{916A117E-F58F-4ED4-A616-20560ABAE644}|src\\core\\LibraryManager.domain\\LibraryManager.Domain\\LibraryManager.Domain.csproj|solutionrelative:src\\core\\librarymanager.domain\\librarymanager.domain\\entities\\base\\baseentity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{35D073CA-1AD0-4FE7-9026-1C6B0E241AE7}|src\\core\\LibraryManager.Application\\LibraryManager.Application.csproj|c:\\users\\zulfu\\onedrive\\desktop\\z\u0027s\\code\\tasks\\miniproject(entity-framework)\\src\\core\\librarymanager.application\\librarymanager.application.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{35D073CA-1AD0-4FE7-9026-1C6B0E241AE7}|src\\core\\LibraryManager.Application\\LibraryManager.Application.csproj|solutionrelative:src\\core\\librarymanager.application\\librarymanager.application.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 483,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\zulfu\\OneDrive\\Desktop\\Z\u0027s\\Code\\Tasks\\MiniProject(Entity-Framework)\\presentation\\LibraryManager.ConsoleApp\\Program.cs",
+              "RelativeDocumentMoniker": "presentation\\LibraryManager.ConsoleApp\\Program.cs",
+              "ToolTip": "C:\\Users\\zulfu\\OneDrive\\Desktop\\Z\u0027s\\Code\\Tasks\\MiniProject(Entity-Framework)\\presentation\\LibraryManager.ConsoleApp\\Program.cs",
+              "RelativeToolTip": "presentation\\LibraryManager.ConsoleApp\\Program.cs",
+              "ViewState": "AgIAAD0AAAAAAAAAAAAgwGMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-02T17:21:17.432Z",
+              "IsPinned": true
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "ManagmentApplication.cs",
+              "DocumentMoniker": "C:\\Users\\zulfu\\OneDrive\\Desktop\\Z\u0027s\\Code\\Tasks\\MiniProject(Entity-Framework)\\presentation\\LibraryManager.ConsoleApp\\ManagmentApplication.cs",
+              "RelativeDocumentMoniker": "presentation\\LibraryManager.ConsoleApp\\ManagmentApplication.cs",
+              "ToolTip": "C:\\Users\\zulfu\\OneDrive\\Desktop\\Z\u0027s\\Code\\Tasks\\MiniProject(Entity-Framework)\\presentation\\LibraryManager.ConsoleApp\\ManagmentApplication.cs",
+              "RelativeToolTip": "presentation\\LibraryManager.ConsoleApp\\ManagmentApplication.cs",
+              "ViewState": "AgIAADAAAAAAAAAAAAAAADgAAAAyAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-03T09:03:48.136Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "IBookRepository.cs",
+              "DocumentMoniker": "C:\\Users\\zulfu\\OneDrive\\Desktop\\Z\u0027s\\Code\\Tasks\\MiniProject(Entity-Framework)\\src\\core\\LibraryManager.Application\\Interfaces\\Repositories\\IBookRepository.cs",
+              "RelativeDocumentMoniker": "src\\core\\LibraryManager.Application\\Interfaces\\Repositories\\IBookRepository.cs",
+              "ToolTip": "C:\\Users\\zulfu\\OneDrive\\Desktop\\Z\u0027s\\Code\\Tasks\\MiniProject(Entity-Framework)\\src\\core\\LibraryManager.Application\\Interfaces\\Repositories\\IBookRepository.cs",
+              "RelativeToolTip": "src\\core\\LibraryManager.Application\\Interfaces\\Repositories\\IBookRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-03T06:47:51.684Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "ReservationItemService.cs",
+              "DocumentMoniker": "C:\\Users\\zulfu\\OneDrive\\Desktop\\Z\u0027s\\Code\\Tasks\\MiniProject(Entity-Framework)\\src\\infrastructure\\LibraryManager.Persistance\\Implementations\\Services\\ReservationItemService.cs",
+              "RelativeDocumentMoniker": "src\\infrastructure\\LibraryManager.Persistance\\Implementations\\Services\\ReservationItemService.cs",
+              "ToolTip": "C:\\Users\\zulfu\\OneDrive\\Desktop\\Z\u0027s\\Code\\Tasks\\MiniProject(Entity-Framework)\\src\\infrastructure\\LibraryManager.Persistance\\Implementations\\Services\\ReservationItemService.cs*",
+              "RelativeToolTip": "src\\infrastructure\\LibraryManager.Persistance\\Implementations\\Services\\ReservationItemService.cs*",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAxwA4AAAAyAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-05T09:54:14.584Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "IReservationItemService.cs",
+              "DocumentMoniker": "C:\\Users\\zulfu\\OneDrive\\Desktop\\Z\u0027s\\Code\\Tasks\\MiniProject(Entity-Framework)\\src\\core\\LibraryManager.Application\\Interfaces\\Services\\IReservationItemService.cs",
+              "RelativeDocumentMoniker": "src\\core\\LibraryManager.Application\\Interfaces\\Services\\IReservationItemService.cs",
+              "ToolTip": "C:\\Users\\zulfu\\OneDrive\\Desktop\\Z\u0027s\\Code\\Tasks\\MiniProject(Entity-Framework)\\src\\core\\LibraryManager.Application\\Interfaces\\Services\\IReservationItemService.cs*",
+              "RelativeToolTip": "src\\core\\LibraryManager.Application\\Interfaces\\Services\\IReservationItemService.cs*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwAwAAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-05T13:17:37.307Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "IAuthorRepository.cs",
+              "DocumentMoniker": "C:\\Users\\zulfu\\OneDrive\\Desktop\\Z\u0027s\\Code\\Tasks\\MiniProject(Entity-Framework)\\src\\core\\LibraryManager.Application\\Interfaces\\Repositories\\IAuthorRepository.cs",
+              "RelativeDocumentMoniker": "src\\core\\LibraryManager.Application\\Interfaces\\Repositories\\IAuthorRepository.cs",
+              "ToolTip": "C:\\Users\\zulfu\\OneDrive\\Desktop\\Z\u0027s\\Code\\Tasks\\MiniProject(Entity-Framework)\\src\\core\\LibraryManager.Application\\Interfaces\\Repositories\\IAuthorRepository.cs",
+              "RelativeToolTip": "src\\core\\LibraryManager.Application\\Interfaces\\Repositories\\IAuthorRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-03T11:08:59.055Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "ReservedItemRepository.cs",
+              "DocumentMoniker": "C:\\Users\\zulfu\\OneDrive\\Desktop\\Z\u0027s\\Code\\Tasks\\MiniProject(Entity-Framework)\\src\\infrastructure\\LibraryManager.Persistance\\Implementations\\Repositories\\ReservedItemRepository.cs",
+              "RelativeDocumentMoniker": "src\\infrastructure\\LibraryManager.Persistance\\Implementations\\Repositories\\ReservedItemRepository.cs",
+              "ToolTip": "C:\\Users\\zulfu\\OneDrive\\Desktop\\Z\u0027s\\Code\\Tasks\\MiniProject(Entity-Framework)\\src\\infrastructure\\LibraryManager.Persistance\\Implementations\\Repositories\\ReservedItemRepository.cs",
+              "RelativeToolTip": "src\\infrastructure\\LibraryManager.Persistance\\Implementations\\Repositories\\ReservedItemRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAABAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-04T19:55:51.017Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "BookRepository.cs",
+              "DocumentMoniker": "C:\\Users\\zulfu\\OneDrive\\Desktop\\Z\u0027s\\Code\\Tasks\\MiniProject(Entity-Framework)\\src\\infrastructure\\LibraryManager.Persistance\\Implementations\\Repositories\\BookRepository.cs",
+              "RelativeDocumentMoniker": "src\\infrastructure\\LibraryManager.Persistance\\Implementations\\Repositories\\BookRepository.cs",
+              "ToolTip": "C:\\Users\\zulfu\\OneDrive\\Desktop\\Z\u0027s\\Code\\Tasks\\MiniProject(Entity-Framework)\\src\\infrastructure\\LibraryManager.Persistance\\Implementations\\Repositories\\BookRepository.cs",
+              "RelativeToolTip": "src\\infrastructure\\LibraryManager.Persistance\\Implementations\\Repositories\\BookRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACsAAABAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-03T08:48:23.996Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "IBookService.cs",
+              "DocumentMoniker": "C:\\Users\\zulfu\\OneDrive\\Desktop\\Z\u0027s\\Code\\Tasks\\MiniProject(Entity-Framework)\\src\\core\\LibraryManager.Application\\Interfaces\\Services\\IBookService.cs",
+              "RelativeDocumentMoniker": "src\\core\\LibraryManager.Application\\Interfaces\\Services\\IBookService.cs",
+              "ToolTip": "C:\\Users\\zulfu\\OneDrive\\Desktop\\Z\u0027s\\Code\\Tasks\\MiniProject(Entity-Framework)\\src\\core\\LibraryManager.Application\\Interfaces\\Services\\IBookService.cs",
+              "RelativeToolTip": "src\\core\\LibraryManager.Application\\Interfaces\\Services\\IBookService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwAsAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-03T16:17:02.199Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "IAuthorService.cs",
+              "DocumentMoniker": "C:\\Users\\zulfu\\OneDrive\\Desktop\\Z\u0027s\\Code\\Tasks\\MiniProject(Entity-Framework)\\src\\core\\LibraryManager.Application\\Interfaces\\Services\\IAuthorService.cs",
+              "RelativeDocumentMoniker": "src\\core\\LibraryManager.Application\\Interfaces\\Services\\IAuthorService.cs",
+              "ToolTip": "C:\\Users\\zulfu\\OneDrive\\Desktop\\Z\u0027s\\Code\\Tasks\\MiniProject(Entity-Framework)\\src\\core\\LibraryManager.Application\\Interfaces\\Services\\IAuthorService.cs",
+              "RelativeToolTip": "src\\core\\LibraryManager.Application\\Interfaces\\Services\\IAuthorService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-03T16:19:09.465Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "BookServices.cs",
+              "DocumentMoniker": "C:\\Users\\zulfu\\OneDrive\\Desktop\\Z\u0027s\\Code\\Tasks\\MiniProject(Entity-Framework)\\src\\infrastructure\\LibraryManager.Persistance\\Implementations\\Services\\BookServices.cs",
+              "RelativeDocumentMoniker": "src\\infrastructure\\LibraryManager.Persistance\\Implementations\\Services\\BookServices.cs",
+              "ToolTip": "C:\\Users\\zulfu\\OneDrive\\Desktop\\Z\u0027s\\Code\\Tasks\\MiniProject(Entity-Framework)\\src\\infrastructure\\LibraryManager.Persistance\\Implementations\\Services\\BookServices.cs",
+              "RelativeToolTip": "src\\infrastructure\\LibraryManager.Persistance\\Implementations\\Services\\BookServices.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB0AAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-03T15:54:02.461Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "AuthorServices.cs",
+              "DocumentMoniker": "C:\\Users\\zulfu\\OneDrive\\Desktop\\Z\u0027s\\Code\\Tasks\\MiniProject(Entity-Framework)\\src\\infrastructure\\LibraryManager.Persistance\\Implementations\\Services\\AuthorServices.cs",
+              "RelativeDocumentMoniker": "src\\infrastructure\\LibraryManager.Persistance\\Implementations\\Services\\AuthorServices.cs",
+              "ToolTip": "C:\\Users\\zulfu\\OneDrive\\Desktop\\Z\u0027s\\Code\\Tasks\\MiniProject(Entity-Framework)\\src\\infrastructure\\LibraryManager.Persistance\\Implementations\\Services\\AuthorServices.cs",
+              "RelativeToolTip": "src\\infrastructure\\LibraryManager.Persistance\\Implementations\\Services\\AuthorServices.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAG4AAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-03T15:53:31.134Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "Author.cs",
+              "DocumentMoniker": "C:\\Users\\zulfu\\OneDrive\\Desktop\\Z\u0027s\\Code\\Tasks\\MiniProject(Entity-Framework)\\src\\core\\LibraryManager.domain\\LibraryManager.Domain\\Entities\\Author.cs",
+              "RelativeDocumentMoniker": "src\\core\\LibraryManager.domain\\LibraryManager.Domain\\Entities\\Author.cs",
+              "ToolTip": "C:\\Users\\zulfu\\OneDrive\\Desktop\\Z\u0027s\\Code\\Tasks\\MiniProject(Entity-Framework)\\src\\core\\LibraryManager.domain\\LibraryManager.Domain\\Entities\\Author.cs",
+              "RelativeToolTip": "src\\core\\LibraryManager.domain\\LibraryManager.Domain\\Entities\\Author.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-03T16:49:07.296Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\zulfu\\OneDrive\\Desktop\\Z\u0027s\\Code\\Tasks\\MiniProject(Entity-Framework)\\src\\infrastructure\\LibraryManager.Persistance\\Data\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "src\\infrastructure\\LibraryManager.Persistance\\Data\\AppDbContext.cs",
+              "ToolTip": "C:\\Users\\zulfu\\OneDrive\\Desktop\\Z\u0027s\\Code\\Tasks\\MiniProject(Entity-Framework)\\src\\infrastructure\\LibraryManager.Persistance\\Data\\AppDbContext.cs",
+              "RelativeToolTip": "src\\infrastructure\\LibraryManager.Persistance\\Data\\AppDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABkAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-03T07:00:03.685Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "20251003104623_InitialMigration.cs",
+              "DocumentMoniker": "C:\\Users\\zulfu\\OneDrive\\Desktop\\Z\u0027s\\Code\\Tasks\\MiniProject(Entity-Framework)\\src\\infrastructure\\LibraryManager.Persistance\\Migrations\\20251003104623_InitialMigration.cs",
+              "RelativeDocumentMoniker": "src\\infrastructure\\LibraryManager.Persistance\\Migrations\\20251003104623_InitialMigration.cs",
+              "ToolTip": "C:\\Users\\zulfu\\OneDrive\\Desktop\\Z\u0027s\\Code\\Tasks\\MiniProject(Entity-Framework)\\src\\infrastructure\\LibraryManager.Persistance\\Migrations\\20251003104623_InitialMigration.cs",
+              "RelativeToolTip": "src\\infrastructure\\LibraryManager.Persistance\\Migrations\\20251003104623_InitialMigration.cs",
+              "ViewState": "AgIAAC4AAAAAAAAAAAAgwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-03T18:03:34.853Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "LibraryManager.Domain.csproj",
+              "DocumentMoniker": "C:\\Users\\zulfu\\OneDrive\\Desktop\\Z\u0027s\\Code\\Tasks\\MiniProject(Entity-Framework)\\src\\core\\LibraryManager.domain\\LibraryManager.Domain\\LibraryManager.Domain.csproj",
+              "RelativeDocumentMoniker": "src\\core\\LibraryManager.domain\\LibraryManager.Domain\\LibraryManager.Domain.csproj",
+              "ToolTip": "C:\\Users\\zulfu\\OneDrive\\Desktop\\Z\u0027s\\Code\\Tasks\\MiniProject(Entity-Framework)\\src\\core\\LibraryManager.domain\\LibraryManager.Domain\\LibraryManager.Domain.csproj",
+              "RelativeToolTip": "src\\core\\LibraryManager.domain\\LibraryManager.Domain\\LibraryManager.Domain.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-10-03T06:06:05.806Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "BaseEntity.cs",
+              "DocumentMoniker": "C:\\Users\\zulfu\\OneDrive\\Desktop\\Z\u0027s\\Code\\Tasks\\MiniProject(Entity-Framework)\\src\\core\\LibraryManager.domain\\LibraryManager.Domain\\Entities\\Base\\BaseEntity.cs",
+              "RelativeDocumentMoniker": "src\\core\\LibraryManager.domain\\LibraryManager.Domain\\Entities\\Base\\BaseEntity.cs",
+              "ToolTip": "C:\\Users\\zulfu\\OneDrive\\Desktop\\Z\u0027s\\Code\\Tasks\\MiniProject(Entity-Framework)\\src\\core\\LibraryManager.domain\\LibraryManager.Domain\\Entities\\Base\\BaseEntity.cs",
+              "RelativeToolTip": "src\\core\\LibraryManager.domain\\LibraryManager.Domain\\Entities\\Base\\BaseEntity.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-03T06:09:29.681Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "LibraryManager.Application.csproj",
+              "DocumentMoniker": "C:\\Users\\zulfu\\OneDrive\\Desktop\\Z\u0027s\\Code\\Tasks\\MiniProject(Entity-Framework)\\src\\core\\LibraryManager.Application\\LibraryManager.Application.csproj",
+              "RelativeDocumentMoniker": "src\\core\\LibraryManager.Application\\LibraryManager.Application.csproj",
+              "ToolTip": "C:\\Users\\zulfu\\OneDrive\\Desktop\\Z\u0027s\\Code\\Tasks\\MiniProject(Entity-Framework)\\src\\core\\LibraryManager.Application\\LibraryManager.Application.csproj",
+              "RelativeToolTip": "src\\core\\LibraryManager.Application\\LibraryManager.Application.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-10-03T06:06:10.102Z"
+            }
+          ]
+        },
+        {
+          "DockedWidth": 499,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "IReservationRepository.cs",
+              "DocumentMoniker": "C:\\Users\\zulfu\\OneDrive\\Desktop\\Z\u0027s\\Code\\Tasks\\MiniProject(Entity-Framework)\\src\\core\\LibraryManager.Application\\Interfaces\\Repositories\\IReservationRepository.cs",
+              "RelativeDocumentMoniker": "src\\core\\LibraryManager.Application\\Interfaces\\Repositories\\IReservationRepository.cs",
+              "ToolTip": "C:\\Users\\zulfu\\OneDrive\\Desktop\\Z\u0027s\\Code\\Tasks\\MiniProject(Entity-Framework)\\src\\core\\LibraryManager.Application\\Interfaces\\Repositories\\IReservationRepository.cs",
+              "RelativeToolTip": "src\\core\\LibraryManager.Application\\Interfaces\\Repositories\\IReservationRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-04T19:51:44.699Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "AuthorRepository.cs",
+              "DocumentMoniker": "C:\\Users\\zulfu\\OneDrive\\Desktop\\Z\u0027s\\Code\\Tasks\\MiniProject(Entity-Framework)\\src\\infrastructure\\LibraryManager.Persistance\\Implementations\\Repositories\\AuthorRepository.cs",
+              "RelativeDocumentMoniker": "src\\infrastructure\\LibraryManager.Persistance\\Implementations\\Repositories\\AuthorRepository.cs",
+              "ToolTip": "C:\\Users\\zulfu\\OneDrive\\Desktop\\Z\u0027s\\Code\\Tasks\\MiniProject(Entity-Framework)\\src\\infrastructure\\LibraryManager.Persistance\\Implementations\\Repositories\\AuthorRepository.cs",
+              "RelativeToolTip": "src\\infrastructure\\LibraryManager.Persistance\\Implementations\\Repositories\\AuthorRepository.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAAkAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-04T16:40:12.599Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "ReservedItem.cs",
+              "DocumentMoniker": "C:\\Users\\zulfu\\OneDrive\\Desktop\\Z\u0027s\\Code\\Tasks\\MiniProject(Entity-Framework)\\src\\core\\LibraryManager.domain\\LibraryManager.Domain\\Entities\\ReservedItem.cs",
+              "RelativeDocumentMoniker": "src\\core\\LibraryManager.domain\\LibraryManager.Domain\\Entities\\ReservedItem.cs",
+              "ToolTip": "C:\\Users\\zulfu\\OneDrive\\Desktop\\Z\u0027s\\Code\\Tasks\\MiniProject(Entity-Framework)\\src\\core\\LibraryManager.domain\\LibraryManager.Domain\\Entities\\ReservedItem.cs",
+              "RelativeToolTip": "src\\core\\LibraryManager.domain\\LibraryManager.Domain\\Entities\\ReservedItem.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-04T18:31:01.612Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Book.cs",
+              "DocumentMoniker": "C:\\Users\\zulfu\\OneDrive\\Desktop\\Z\u0027s\\Code\\Tasks\\MiniProject(Entity-Framework)\\src\\core\\LibraryManager.domain\\LibraryManager.Domain\\Entities\\Book.cs",
+              "RelativeDocumentMoniker": "src\\core\\LibraryManager.domain\\LibraryManager.Domain\\Entities\\Book.cs",
+              "ToolTip": "C:\\Users\\zulfu\\OneDrive\\Desktop\\Z\u0027s\\Code\\Tasks\\MiniProject(Entity-Framework)\\src\\core\\LibraryManager.domain\\LibraryManager.Domain\\Entities\\Book.cs",
+              "RelativeToolTip": "src\\core\\LibraryManager.domain\\LibraryManager.Domain\\Entities\\Book.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-04T18:31:11.665Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "Helper.cs",
+              "DocumentMoniker": "C:\\Users\\zulfu\\OneDrive\\Desktop\\Z\u0027s\\Code\\Tasks\\MiniProject(Entity-Framework)\\src\\core\\LibraryManager.Application\\Utilities\\Helper.cs",
+              "RelativeDocumentMoniker": "src\\core\\LibraryManager.Application\\Utilities\\Helper.cs",
+              "ToolTip": "C:\\Users\\zulfu\\OneDrive\\Desktop\\Z\u0027s\\Code\\Tasks\\MiniProject(Entity-Framework)\\src\\core\\LibraryManager.Application\\Utilities\\Helper.cs",
+              "RelativeToolTip": "src\\core\\LibraryManager.Application\\Utilities\\Helper.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAxwCUAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-03T10:08:24.751Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

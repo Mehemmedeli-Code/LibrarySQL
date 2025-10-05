@@ -1,0 +1,11 @@
+C:\Users\zulfu\OneDrive\Desktop\Z's\Code\Tasks\MiniProject(Entity-Framework)\src\core\LibraryManager.domain\LibraryManager.Domain\bin\Debug\net8.0\LibraryManager.Domain.deps.json
+C:\Users\zulfu\OneDrive\Desktop\Z's\Code\Tasks\MiniProject(Entity-Framework)\src\core\LibraryManager.domain\LibraryManager.Domain\bin\Debug\net8.0\LibraryManager.Domain.dll
+C:\Users\zulfu\OneDrive\Desktop\Z's\Code\Tasks\MiniProject(Entity-Framework)\src\core\LibraryManager.domain\LibraryManager.Domain\bin\Debug\net8.0\LibraryManager.Domain.pdb
+C:\Users\zulfu\OneDrive\Desktop\Z's\Code\Tasks\MiniProject(Entity-Framework)\src\core\LibraryManager.domain\LibraryManager.Domain\obj\Debug\net8.0\LibraryManager.Domain.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\zulfu\OneDrive\Desktop\Z's\Code\Tasks\MiniProject(Entity-Framework)\src\core\LibraryManager.domain\LibraryManager.Domain\obj\Debug\net8.0\LibraryManager.Domain.AssemblyInfoInputs.cache
+C:\Users\zulfu\OneDrive\Desktop\Z's\Code\Tasks\MiniProject(Entity-Framework)\src\core\LibraryManager.domain\LibraryManager.Domain\obj\Debug\net8.0\LibraryManager.Domain.AssemblyInfo.cs
+C:\Users\zulfu\OneDrive\Desktop\Z's\Code\Tasks\MiniProject(Entity-Framework)\src\core\LibraryManager.domain\LibraryManager.Domain\obj\Debug\net8.0\LibraryManager.Domain.csproj.CoreCompileInputs.cache
+C:\Users\zulfu\OneDrive\Desktop\Z's\Code\Tasks\MiniProject(Entity-Framework)\src\core\LibraryManager.domain\LibraryManager.Domain\obj\Debug\net8.0\LibraryManager.Domain.dll
+C:\Users\zulfu\OneDrive\Desktop\Z's\Code\Tasks\MiniProject(Entity-Framework)\src\core\LibraryManager.domain\LibraryManager.Domain\obj\Debug\net8.0\refint\LibraryManager.Domain.dll
+C:\Users\zulfu\OneDrive\Desktop\Z's\Code\Tasks\MiniProject(Entity-Framework)\src\core\LibraryManager.domain\LibraryManager.Domain\obj\Debug\net8.0\LibraryManager.Domain.pdb
+C:\Users\zulfu\OneDrive\Desktop\Z's\Code\Tasks\MiniProject(Entity-Framework)\src\core\LibraryManager.domain\LibraryManager.Domain\obj\Debug\net8.0\ref\LibraryManager.Domain.dll
